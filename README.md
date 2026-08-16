@@ -12,7 +12,7 @@
 * Spring Boot(Framework para construção de API REST
 * MySQL(Banco de Dados Relacional)
 * HTML5 e CSS3
-* JavaScript(Vanila - Consumo de Json da API)
+*JavaScript(Vanila - Consumo de Json da API)
 
 ## Status: 
 Em Desenvolvimento.
