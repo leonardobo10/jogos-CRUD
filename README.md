@@ -1,2 +1,3 @@
-# jogos-CRUD
-Um CRUD de uma plataforma de jogos baseada na steam
+# Catalogo de Jogos
+## Funcionalidades:
+-[ ] **Create:** cadastro de novos jogos no cátalogo.
